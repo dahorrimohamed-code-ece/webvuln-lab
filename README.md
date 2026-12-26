@@ -53,7 +53,11 @@ Each check is one short, commented file under [`webvuln/checks/`](webvuln/checks
 
 ## Example output
 
-Scanning the bundled demo app finds, among others:
+The HTML report from scanning the bundled demo app:
+
+![webvuln-lab HTML report listing 14 findings by severity](docs/report.jpg)
+
+In the terminal, scanning the demo finds, among others:
 
 ```
 [HIGH]   SQL injection (error-based) — /user (param: id)
